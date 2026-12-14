@@ -1,5 +1,17 @@
 # Agent Memory Checkpoint System
 
+![Project card](card.png)
+
+[![CI](https://github.com/Venkataratish/agent-memory-checkpoint-system/actions/workflows/tests.yml/badge.svg)](https://github.com/Venkataratish/agent-memory-checkpoint-system/actions/workflows/tests.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/language-Python-blue.svg)
+
+## Evaluation / Proof
+
+| Item | Result |
+| --- | --- |
+| Tests | 14 passing |
+| Live demo | https://venkataratish.github.io/projects/agent-memory-checkpoint/ |
+| Status | Honest v1 — no LLM yet |
+
 Long-running AI agents lose context mid-task. Tool outputs, retries, and
 clarifications fill the context window. The model drops the original goal,
 repeats finished steps, or changes the plan silently.
